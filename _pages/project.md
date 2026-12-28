@@ -100,15 +100,16 @@ html[data-theme="dark"] .archive summary em {
 - `Role:` Course Support Assistant — course-support office operations, English/Japanese assistance, computer-lab & server administration, and planning/operation of faculty training, engineer certification exams, and the design-skills competition
 
 <details>
-<summary><strong><code>2026–Present</code> TA Scheduling System — first-come-first-served slot reservation (in production)</strong></summary>
+<summary><strong><code>2026–Present</code> TA Work-Shift Scheduler — point-bidding allocation system (in production)</strong></summary>
 <div markdown="1">
 
+- `Link:` [GitHub](https://github.com/HyeonjongJang/shift-bidding-scheduler)
 - `Role:` Developer
-- `Tech Stack:` Python, Web Application, Database
+- `Tech Stack:` JavaScript, Cloudflare Workers, D1 (SQLite), Preact
 - `Contents:` <br/>
-1. Built a ticket-style reservation system that automatically accepts teaching-assistant timetable sign-ups on a first-come-first-served basis. <br/>
-2. Replaced manual, error-prone scheduling with an automated intake flow, eliminating double-booking and cutting coordination overhead. <br/>
-3. Deployed to real operation and adopted by the Humanitas College course-support office. <br/>
+1. Built a point-bidding work-shift scheduler: teaching assistants bid points on available work dates, and an administrator runs point-priority allocation across multiple rounds (ties broken by submission time). <br/>
+2. Replaced a manual, error-prone roster process with an automated flow — rounds open and close on schedule, allocation runs automatically, and the admin can hand-adjust and export the final roster to Excel. <br/>
+3. Serverless architecture on Cloudflare Workers with a D1 database and PBKDF2-based authentication; deployed to real operation and adopted by the Humanitas College course-support office. <br/>
 
 </div>
 </details>
