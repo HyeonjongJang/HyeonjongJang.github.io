@@ -111,6 +111,14 @@ html[data-theme="dark"] .archive summary em {
 2. Replaced a manual, error-prone roster process with an automated flow — rounds open and close on schedule, allocation runs automatically, and the admin can hand-adjust and export the final roster to Excel. <br/>
 3. Serverless architecture on Cloudflare Workers with a D1 database and PBKDF2-based authentication; deployed to real operation and adopted by the Humanitas College course-support office. <br/>
 
+<p class="small muted"><strong>Screenshots</strong> — rendered locally with synthetic demo data; no real personal information is shown.</p>
+
+<img src="/images/ta-scheduler-admin-tour.gif" alt="Admin dashboard tour: roster, application rounds, day settings, and assistant settings" style="display:block; margin:0.7em auto; max-width:820px; width:100%; border:1px solid #e6e8eb; border-radius:6px;" />
+
+<img src="/images/ta-scheduler-ta-calendar.png" alt="Teaching assistant point-bidding calendar showing per-day points and allocation results" style="display:block; margin:0.7em auto; max-width:720px; width:100%; border:1px solid #e6e8eb; border-radius:6px;" />
+
+<img src="/images/ta-scheduler-admin-roster.png" alt="Admin allocation roster with per-assistant hours and remaining points" style="display:block; margin:0.7em auto; max-width:720px; width:100%; border:1px solid #e6e8eb; border-radius:6px;" />
+
 </div>
 </details>
 
