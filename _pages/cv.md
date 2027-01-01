@@ -11,8 +11,8 @@ redirect_from:
 
 Education
 ======
-* `2025.03 - Present`, M.S., Department of Artificial Intelligence, Kyung Hee University, Yongin, Korea
-* `2019.03 - 2025.02`, B.S., Department of Software (Double Major: Department of Artificial Intelligence), Dongseo University, Busan, Korea
+* `2025.03 - Present`, M.S., Department of Artificial Intelligence, Kyung Hee University, Yongin, Korea — **GPA 4.12/4.3**
+* `2019.03 - 2025.02`, B.S., Department of Software (Double Major: Department of Artificial Intelligence), Dongseo University, Busan, Korea — **GPA 4.19/4.5**
 
 <br/>
 
